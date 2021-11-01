@@ -1,2 +1,1 @@
-Welcome to the Recursos wiki!
-Perfilamiento de datos
+Wiki Sergio Hernan Pinzón Meneses
